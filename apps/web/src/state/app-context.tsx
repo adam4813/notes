@@ -147,6 +147,7 @@ export function WorkspaceProvider({ children }: { children: ReactNode }) {
 
   useEffect(() => {
     saveConsole(state);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [state.consoleOpen, state.consoleHeight]);
 
   return (

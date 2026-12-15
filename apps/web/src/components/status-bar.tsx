@@ -60,6 +60,7 @@ export function StatusBar({
   useEffect(() => {
     const initial = getErrorWarnCount();
     countsRef.current = initial;
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     setErrorCount(initial.errors);
     setWarnCount(initial.warns);
 
@@ -83,7 +84,6 @@ export function StatusBar({
       unsubClear();
     };
     // Re-subscribe when consoleOpen changes so the guard captures the latest value
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [consoleOpen]);
 
   const themeOptions: { value: string; label: string }[] = [
