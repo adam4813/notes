@@ -1,6 +1,6 @@
 {
   "name": "@notes/note-mermaid",
-  "version": "0.11.0",
+  "version": "0.12.0",
   "private": true,
   "description": "Mermaid diagram note type, markdown-backed (first-party plugin).",
   "type": "module",
@@ -15,7 +15,7 @@
   },
   "dependencies": {
     "@notes/core": "*",
-    "mermaid": "^12.2.0"
+    "mermaid": "^12.4.1"
   },
   "peerDependencies": {
     "react": "^19.3.1",
